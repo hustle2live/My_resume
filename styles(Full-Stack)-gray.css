@@ -222,7 +222,7 @@ h4.work-experience-description {
 
 .cv-photo {
    display: block;
-   overflow: visible;
+   overflow: hidden;
    /* background: transparent; */
    border-radius: 50% 50% / 50% 50%;
    height: 340px;
