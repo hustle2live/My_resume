@@ -1,5 +1,6 @@
 .resume-page {
    --ink: #1b2b3b;
+   --heading: var(--ink);
    --muted: #526576;
    --accent: #146c68;
    --sidebar: #172f40;
@@ -15,6 +16,7 @@
 
 .resume-page.resume-gray {
    --ink: #25303d;
+   --heading: var(--ink);
    --muted: #576675;
    --accent: #435d76;
    --sidebar: #344453;
@@ -22,6 +24,16 @@
    --sidebar-muted: #d0dbe1;
    --sidebar-accent: #c1d9e8;
    --line: #dce3e8;
+}
+
+.resume-page:not(.resume-gray) {
+   --ink: #e2e8f0;
+   --heading: #ffffff;
+   --muted: #c1d2d3;
+   --accent: #9ce0d4;
+   --sidebar: #1d3137;
+   --line: #526b70;
+   background: #101f27;
 }
 
 .resume-page *,
@@ -32,14 +44,19 @@
 
 .resume-page .main-container {
    display: flex;
-   flex-direction: row-reverse;
+   flex-direction: row;
    width: min(100%, 1120px);
    max-width: 1120px;
    min-height: 0;
    height: auto;
    margin: 32px auto;
-   background: #fff;
+   background: #243d45;
    box-shadow: 0 16px 48px rgba(23, 47, 64, 0.12);
+}
+
+.resume-page.resume-gray .main-container {
+   flex-direction: row-reverse;
+   background: #fff;
 }
 
 .resume-page .main-content-section {
@@ -82,6 +99,15 @@
    object-fit: cover;
 }
 
+.resume-page:not(.resume-gray) .cv-photo {
+   width: 220px;
+   height: auto;
+   max-width: calc(100% - 48px);
+   aspect-ratio: 1;
+   border: 1.5px solid rgba(143, 215, 205, 0.45);
+   border-radius: 8px;
+}
+
 .resume-page .sidebar-info-section {
    padding: 0;
    color: var(--sidebar-text);
@@ -114,7 +140,7 @@
 .resume-page .sidebar-section span {
    color: var(--sidebar-text);
    font-size: 13px;
-   line-height: 1.6;
+   line-height: 1.65;
    overflow-wrap: anywhere;
 }
 
@@ -125,6 +151,10 @@
 
 .resume-page .sidebar-section a {
    text-decoration-color: rgba(255, 255, 255, 0.4);
+}
+
+.resume-page .contact-section a {
+   text-decoration: none;
 }
 
 .resume-page .sidebar-section a:hover {
@@ -143,6 +173,23 @@
    margin: 0 0 7px;
 }
 
+.resume-page .contact-section-link {
+   display: flex;
+   align-items: center;
+   gap: 9px;
+}
+
+.resume-page .contact-icon {
+   width: 14px;
+   height: 14px;
+   flex-shrink: 0;
+   color: var(--sidebar-accent);
+}
+
+.resume-page .contact-section a.work-experience-subtitle {
+   color: var(--sidebar-text);
+}
+
 .resume-page .sidebar-section .tech-skills-item p,
 .resume-page .sidebar-section .education p {
    margin: 0;
@@ -156,7 +203,7 @@
 
 .resume-page .my-name-section {
    margin: 0;
-   color: var(--ink);
+   color: var(--heading);
    font-size: 32px;
    font-weight: 700;
    letter-spacing: -0.035em;
@@ -183,11 +230,13 @@
 .resume-page .my-work-experience-section > h3,
 .resume-page .my-education-section > h3,
 .resume-page .my-work-experience-section .company > h3 {
-   margin: 22px 0 12px;
+   margin: 24px 0 12px;
    padding-bottom: 8px;
    border-bottom: 2px solid var(--line);
-   color: var(--ink);
-   font-size: 19px;
+   color: var(--heading);
+   font-size: 20px;
+   font-weight: 700;
+   letter-spacing: 0.01em;
    line-height: 1.3;
 }
 
@@ -195,10 +244,14 @@
    margin-bottom: 17px;
 }
 
+.resume-page .company + .company {
+   margin-top: 22px;
+}
+
 .resume-page .my-work-experience-section .work-experience-title {
    margin: 0 0 7px;
    padding: 0;
-   color: var(--ink);
+   color: var(--heading);
    font-size: 16px;
    line-height: 1.5;
 }
@@ -220,7 +273,7 @@
 .resume-page h4.work-experience-description {
    color: var(--ink);
    font-size: 14px !important;
-   line-height: 1.65;
+   line-height: 1.7;
 }
 
 .resume-page .my-work-experience-section .experience-intro {
@@ -233,6 +286,7 @@
    margin: 0;
    padding-left: 20px;
    list-style: disc;
+   line-height: 1.75;
 }
 
 .resume-page .my-work-experience-section .work-experience-description.list li {
@@ -244,16 +298,33 @@
    color: var(--accent);
 }
 
+.resume-page .my-name-section.resume-role .role-stack {
+   color: var(--muted);
+   font-weight: 400;
+}
+
+.resume-page .key-achievements {
+   margin: 16px 0 0;
+   padding: 2px 0 2px 14px;
+   border-left: 2px solid var(--accent);
+}
+
 .resume-page .experience-subheading {
-   margin: 12px 0 7px;
+   margin: 0 0 7px;
    color: var(--accent);
-   font-size: 14px;
+   font-size: 13px;
+   letter-spacing: 0.06em;
    line-height: 1.4;
+   text-transform: uppercase;
+}
+
+.resume-page .key-achievements .work-experience-description.list li:last-child {
+   margin-bottom: 0;
 }
 
 .resume-page strong,
 .resume-page b {
-   color: var(--ink);
+   color: var(--heading);
    font-weight: 700;
 }
 
@@ -286,8 +357,28 @@
    color: var(--accent);
 }
 
+.resume-page .my-education-section .training-note {
+   margin: 2px 0 0;
+   color: var(--muted);
+   font-size: 13px !important;
+   line-height: 1.55;
+}
+
+.resume-page .my-education-section .credential,
+.resume-page .my-education-section .credential span {
+   font-size: inherit;
+}
+
+.resume-page .my-education-section h4 .work-experience-subtitle {
+   margin-left: 4px;
+   color: var(--muted);
+   font-size: 13px;
+   font-weight: 400;
+}
+
 @media screen and (max-width: 850px) {
-   .resume-page .main-container {
+   .resume-page .main-container,
+   .resume-page.resume-gray .main-container {
       flex-direction: column;
       width: 100%;
       margin: 0;
@@ -328,10 +419,12 @@
       max-width: none;
       margin: 0;
       box-shadow: none;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
    }
 
    .resume-page .main-content-section {
-      padding: 18px 20px;
+      padding: 14px 20px 10px;
    }
 
    .resume-page .sidebar-section {
@@ -350,10 +443,17 @@
       border-color: rgba(255, 255, 255, 0.55);
    }
 
+   .resume-page:not(.resume-gray) .cv-photo {
+      width: 110px;
+      height: auto;
+      border: 1.5px solid rgba(143, 215, 205, 0.45);
+      border-radius: 8px;
+   }
+
    .resume-page .contact-section,
    .resume-page .tech-skills-section,
    .resume-page .soft-skills-section {
-      margin: 16px 16px 0;
+      margin: 12px 16px 0;
    }
 
    .resume-page .sidebar-title {
@@ -373,12 +473,22 @@
    .resume-page .tech-skills-item {
       color: var(--sidebar-text);
       font-size: 11px !important;
-      line-height: 1.4;
+      line-height: 1.45;
    }
 
    .resume-page .contact-section-link,
    .resume-page .tech-skills-item {
-      margin-bottom: 4px;
+      margin-bottom: 2px;
+   }
+
+   .resume-page .my-education-section h4 .work-experience-subtitle {
+      font-size: 10.5px;
+   }
+
+   .resume-page .my-education-section .training-note {
+      margin-top: 1px;
+      font-size: 10.5px !important;
+      line-height: 1.45;
    }
 
    .resume-page .my-description-section {
@@ -399,7 +509,7 @@
    .resume-page .work-experience-description,
    .resume-page h4.work-experience-description {
       font-size: 11px !important;
-      line-height: 1.4;
+      line-height: 1.5;
    }
 
    .resume-page .my-work-experience-section > h3,
@@ -407,11 +517,16 @@
    .resume-page .my-work-experience-section .company > h3 {
       margin: 12px 0 7px;
       padding-bottom: 4px;
-      font-size: 15px;
+      font-size: 15.5px;
+      font-weight: 700;
    }
 
    .resume-page .company {
       margin-bottom: 10px;
+   }
+
+   .resume-page .company + .company {
+      margin-top: 13px;
    }
 
    .resume-page .my-work-experience-section .work-experience-title {
@@ -423,17 +538,26 @@
       font-size: 11px;
    }
 
+   .resume-page .my-work-experience-section .work-experience-description.list {
+      line-height: 1.5;
+   }
+
    .resume-page .my-work-experience-section .work-experience-description.list li,
    .resume-page .my-education-section li {
-      margin-bottom: 3px;
+      margin-bottom: 2px;
    }
 
    .resume-page .my-education-section .work-experience-description.list {
       padding-left: 14px;
    }
 
+   .resume-page .key-achievements {
+      margin-top: 10px;
+      padding-left: 10px;
+   }
+
    .resume-page .experience-subheading {
-      margin: 7px 0 4px;
-      font-size: 11px;
+      margin: 0 0 4px;
+      font-size: 10.5px;
    }
 }
