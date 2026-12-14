@@ -158,7 +158,8 @@ h4.work-experience-description {
    margin: 0 auto;
    box-shadow: 6px 6px 20px rgba(102, 65, 65, 0.1);
    width: 1240px;
-   height: 1754px;
+   min-height: 1754px;
+   height: auto;
 }
 
 .main-content-section {
@@ -596,12 +597,15 @@ h3 {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      overflow: hidden;
+      overflow: visible;
    }
 
    .main-container {
       margin: 0;
       padding: 0;
       box-shadow: none !important;
+      width: 100%;
+      min-height: 0;
+      height: auto;
    }
 }
