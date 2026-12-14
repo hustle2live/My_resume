@@ -12,10 +12,11 @@
          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       />
       <link rel="stylesheet" href="./styles.css" />
+      <link rel="stylesheet" href="./resume-modern.css" />
       <title>Full-Stack Engineer / React Developer (TypeScript, Next.js, GraphQL)</title>
    </head>
 
-   <body>
+   <body class="resume-page">
       <div class="main-container">
          <div class="main-content-section">
             <div class="about-me-section">
@@ -25,7 +26,7 @@
 
                      <p class="work-experience-subtitle location">Kyiv, Ukraine</p>
 
-                     <p class="my-name-section">Full-Stack Engineer / React Developer</p>
+                     <p class="my-name-section resume-role">Full-Stack Engineer / React Developer</p>
 
                      <p class="">
                         Full-Stack Engineer building end-to-end web products in TypeScript, from customer-facing flows
@@ -51,66 +52,71 @@
                      <span class="orange">E-Commerce &amp; Operations Platform</span>
                      <span class="work-experience-subtitle">2025 - Present</span>
                   </h4>
+                  <p class="work-experience-description experience-intro">
+                     Developing customer-facing apps, internal operations tools, and backend integrations in a
+                     Turborepo / Next.js monorepo.
+                  </p>
                   <ul class="work-experience-description list">
                      <li>
-                        Developed customer-facing apps and internal tools in a Turborepo / Next.js monorepo. Built
-                        multi-step sell-form flows to improve customer data completeness and route leads into sales
-                        workflows (React, tRPC, Apollo Client, TanStack Query, Zod).
+                        <strong>Sell forms &amp; lead flow:</strong> Built multi-step forms that improved customer data completeness and routed leads into
+                        sales workflows (React, tRPC, Apollo Client, TanStack Query, Zod).
                      </li>
                      <li>
-                        Developed internal admin dashboards integrating CRM and third-party services to automate sales
+                        <strong>Admin tools &amp; operations:</strong> Built dashboards and integrated CRM and third-party services to automate sales
                         operations and post-sale support (React Admin, PostgreSQL, Hasura, HubSpot, Resend).
                      </li>
                      <li>
-                        Created calculation tools, business metrics, data tables, and charts for sales, market trends,
-                        purchasing, and pricing decisions.
+                        <strong>Analytics &amp; pricing:</strong> Created calculation tools, stored business metrics, and built tables and charts to support
+                        sales, market, purchasing, and pricing decisions.
                      </li>
                      <li>
-                        Implemented client/server caching, optimistic updates, asynchronous jobs, and webhook handlers
+                        <strong>Performance &amp; integrations:</strong> Implemented client/server caching, optimistic updates, asynchronous jobs, and webhook handlers
                         for invoices, orders, and email (TanStack Query, Redis / Vercel KV, Clerk, Auth0, Slack API).
+                     </li>
+                  </ul>
+                  <h5 class="experience-subheading">Key achievements</h5>
+                  <ul class="work-experience-description list">
+                     <li>Reduced operational and data-sync errors across the database, admin apps, and integrations by approximately <b>70%</b> in one quarter.</li>
+                     <li>Cut lead and customer response time from <b>4-6+ hours to approximately 30 minutes</b> through improved routing, data sync, and automated notifications.</li>
+                     <li>Reduced external API load and improved UI speed through prefetching, caching, and optimistic updates.</li>
+                  </ul>
+               </div>
+
+               <div class="company">
+                  <h4 class="work-experience-title">
+                     Freelance Web Developer <span class="regular"> | </span>
+                     <span class="orange">Client Projects</span>
+                     <span class="work-experience-subtitle">2023 - 2025</span>
+                  </h4>
+                  <ul class="work-experience-description list">
+                     <li>
+                        Delivered websites, landing pages, and short-term web projects for clients in EdTech,
+                        automotive, and other business domains.
+                     </li>
+                     <li>
+                        Built and launched an online course platform with payment integration and Telegram Bot
+                        access control; it onboarded <b>60+ paying clients</b> in its first two months.
                      </li>
                   </ul>
                </div>
 
                <div class="company">
                   <h4 class="work-experience-title">
-                     Freelance Full-Stack / Front-End Developer
+                     Web &amp; Mobile Internships
                      <span class="work-experience-subtitle">2023 - 2025</span>
                   </h4>
                   <ul class="work-experience-description list">
                      <li>
-                        Delivered commercial web applications across EdTech and automotive/business domains,
-                        including an online course platform with payments and Telegram Bot access control; onboarded
-                        60+ paying clients in its first two months.
+                        Contributed to React / Next.js and Node.js projects in EdTech, Healthcare, and HR SaaS
+                        during approximately six months of internships.
                      </li>
-                     <li>
-                        Completed approximately six months of internships contributing to React / Next.js and Node.js
-                        web and mobile projects in EdTech, Healthcare, and HR SaaS.
-                     </li>
-                  </ul>
-               </div>
-
-               <div class="company">
-                  <h3>Key Achievements</h3>
-                  <ul class="work-experience-description list">
-                     <li>Reduced operational and data-sync errors by approximately 70% within one quarter.</li>
-                     <li>
-                        Cut lead and customer response time from 4-6+ hours to approximately 30 minutes through
-                        improved sell-form routing, data sync, and automated notifications.
-                     </li>
-                     <li>
-                        Reduced external API load and improved UI speed through prefetching, client/server caching,
-                        and optimistic updates.
-                     </li>
-                     <li>Built analytics and calculation tools supporting pricing and purchasing decisions.</li>
-                     <li>Launched a commercial online course platform from scratch, onboarding 60+ paying clients in its first two months.</li>
                   </ul>
                </div>
                <div class="company">
                   <h3>Work Preferences</h3>
                   <ul class="work-experience-description list">
                      <li>Full-time, long-term React / TypeScript product role; Next.js and GraphQL are a plus.</li>
-                     <li>Remote or hybrid / office in Kyiv; product company or strong engineering team with an experienced Tech Lead.</li>
+                     <li>Remote or hybrid / office in Kyiv; product company or strong engineering team. An experienced Tech Lead is a plus.</li>
                      <li>Compensation in USD / EUR or UAH pegged to USD / EUR; accounting support for a Ukrainian sole proprietorship is a plus.</li>
                      <li>Military reservation is a strong plus.</li>
                   </ul>
