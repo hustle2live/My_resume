@@ -149,7 +149,7 @@
 }
 
 .resume-page .my-description-section {
-   margin: 0 0 30px;
+   margin: 0 0 18px;
    color: var(--ink);
    text-align: left;
 }
@@ -173,7 +173,7 @@
 
 .resume-page .my-description-section p:not(.my-name-section),
 .resume-page .my-description-section > .work-experience-subtitle.location {
-   margin: 8px 0;
+   margin: 5px 0;
    padding: 0;
    color: var(--muted);
    font-size: 14px;
@@ -183,7 +183,7 @@
 .resume-page .my-work-experience-section > h3,
 .resume-page .my-education-section > h3,
 .resume-page .my-work-experience-section .company > h3 {
-   margin: 30px 0 16px;
+   margin: 22px 0 12px;
    padding-bottom: 8px;
    border-bottom: 2px solid var(--line);
    color: var(--ink);
@@ -192,11 +192,11 @@
 }
 
 .resume-page .company {
-   margin-bottom: 25px;
+   margin-bottom: 17px;
 }
 
 .resume-page .my-work-experience-section .work-experience-title {
-   margin: 0 0 10px;
+   margin: 0 0 7px;
    padding: 0;
    color: var(--ink);
    font-size: 16px;
@@ -224,15 +224,8 @@
 }
 
 .resume-page .my-work-experience-section .experience-intro {
-   margin: 0 0 10px;
+   margin: 0 0 6px;
    padding: 0;
-   color: var(--muted);
-}
-
-.resume-page .work-preferences {
-   margin: 0;
-   padding-left: 14px;
-   border-left: 2px solid var(--line);
    color: var(--muted);
 }
 
@@ -243,7 +236,7 @@
 }
 
 .resume-page .my-work-experience-section .work-experience-description.list li {
-   margin-bottom: 10px;
+   margin-bottom: 7px;
    padding-left: 2px;
 }
 
@@ -252,7 +245,7 @@
 }
 
 .resume-page .experience-subheading {
-   margin: 18px 0 10px;
+   margin: 12px 0 7px;
    color: var(--accent);
    font-size: 14px;
    line-height: 1.4;
@@ -269,7 +262,7 @@
 }
 
 .resume-page .my-education-section li {
-   margin: 0 0 10px;
+   margin: 0 0 6px;
    list-style: disc;
 }
 
@@ -278,7 +271,7 @@
 }
 
 .resume-page .my-education-section .work-experience-description p {
-   margin: 4px 0;
+   margin: 2px 0;
 }
 
 .resume-page .my-education-section .work-experience-description.list {
@@ -343,8 +336,10 @@
 
    .resume-page .sidebar-section {
       padding-bottom: 0;
-      border-right: 1px solid #dce3e8 !important;
-      background: #fff;
+      background: var(--sidebar);
+      color: var(--sidebar-text);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
    }
 
    .resume-page .cv-photo,
@@ -352,7 +347,7 @@
       width: 100px;
       height: 100px;
       margin-top: 20px;
-      border-color: #dce3e8;
+      border-color: rgba(255, 255, 255, 0.55);
    }
 
    .resume-page .contact-section,
@@ -364,8 +359,8 @@
    .resume-page .sidebar-title {
       margin-bottom: 7px;
       padding-bottom: 4px;
-      border-color: #dce3e8;
-      color: #1b5053;
+      border-color: rgba(255, 255, 255, 0.2);
+      color: var(--sidebar-accent);
       font-size: 11px;
    }
 
@@ -376,7 +371,7 @@
    .resume-page .sidebar-section .work-experience-subtitle,
    .resume-page .sidebar-info-section,
    .resume-page .tech-skills-item {
-      color: #25303d;
+      color: var(--sidebar-text);
       font-size: 11px !important;
       line-height: 1.4;
    }
@@ -387,7 +382,7 @@
    }
 
    .resume-page .my-description-section {
-      margin-bottom: 16px;
+      margin-bottom: 12px;
    }
 
    .resume-page .my-name-section {
@@ -410,17 +405,17 @@
    .resume-page .my-work-experience-section > h3,
    .resume-page .my-education-section > h3,
    .resume-page .my-work-experience-section .company > h3 {
-      margin: 16px 0 9px;
+      margin: 12px 0 7px;
       padding-bottom: 4px;
       font-size: 15px;
    }
 
    .resume-page .company {
-      margin-bottom: 14px;
+      margin-bottom: 10px;
    }
 
    .resume-page .my-work-experience-section .work-experience-title {
-      margin-bottom: 6px;
+      margin-bottom: 4px;
       font-size: 13px;
    }
 
@@ -430,7 +425,7 @@
 
    .resume-page .my-work-experience-section .work-experience-description.list li,
    .resume-page .my-education-section li {
-      margin-bottom: 4px;
+      margin-bottom: 3px;
    }
 
    .resume-page .my-education-section .work-experience-description.list {
@@ -438,7 +433,7 @@
    }
 
    .resume-page .experience-subheading {
-      margin: 9px 0 5px;
+      margin: 7px 0 4px;
       font-size: 11px;
    }
 }
