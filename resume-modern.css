@@ -371,6 +371,7 @@
 
 .resume-page .my-education-section h4 .work-experience-subtitle {
    margin-left: 4px;
+   white-space: nowrap;
    color: var(--muted);
    font-size: 13px;
    font-weight: 400;
@@ -409,6 +410,11 @@
    }
 }
 
+@page {
+   size: A4;
+   margin: 0;
+}
+
 @media print {
    .resume-page {
       background: #fff;
@@ -417,6 +423,7 @@
    .resume-page .main-container {
       width: 100%;
       max-width: none;
+      min-height: 100vh;
       margin: 0;
       box-shadow: none;
       -webkit-print-color-adjust: exact;
@@ -424,7 +431,7 @@
    }
 
    .resume-page .main-content-section {
-      padding: 14px 20px 10px;
+      padding: 30px 28px 20px;
    }
 
    .resume-page .sidebar-section {
@@ -444,7 +451,7 @@
    }
 
    .resume-page:not(.resume-gray) .cv-photo {
-      width: 110px;
+      width: 130px;
       height: auto;
       border: 1.5px solid rgba(143, 215, 205, 0.45);
       border-radius: 8px;
@@ -453,7 +460,7 @@
    .resume-page .contact-section,
    .resume-page .tech-skills-section,
    .resume-page .soft-skills-section {
-      margin: 12px 16px 0;
+      margin: 16px 20px 0;
    }
 
    .resume-page .sidebar-title {
@@ -461,7 +468,7 @@
       padding-bottom: 4px;
       border-color: rgba(255, 255, 255, 0.2);
       color: var(--sidebar-accent);
-      font-size: 11px;
+      font-size: 12px;
    }
 
    .resume-page .sidebar-section,
@@ -472,8 +479,8 @@
    .resume-page .sidebar-info-section,
    .resume-page .tech-skills-item {
       color: var(--sidebar-text);
-      font-size: 11px !important;
-      line-height: 1.45;
+      font-size: 12px !important;
+      line-height: 1.5;
    }
 
    .resume-page .contact-section-link,
@@ -482,12 +489,12 @@
    }
 
    .resume-page .my-education-section h4 .work-experience-subtitle {
-      font-size: 10.5px;
+      font-size: 11px;
    }
 
    .resume-page .my-education-section .training-note {
       margin-top: 1px;
-      font-size: 10.5px !important;
+      font-size: 11px !important;
       line-height: 1.45;
    }
 
@@ -496,28 +503,28 @@
    }
 
    .resume-page .my-name-section {
-      font-size: 24px;
+      font-size: 27px;
    }
 
    .resume-page .my-name-section.resume-role {
-      margin: 8px 0;
-      font-size: 15px;
+      margin: 10px 0 8px;
+      font-size: 16.5px;
    }
 
    .resume-page .my-description-section p:not(.my-name-section),
    .resume-page .my-description-section > .work-experience-subtitle.location,
    .resume-page .work-experience-description,
    .resume-page h4.work-experience-description {
-      font-size: 11px !important;
+      font-size: 12px !important;
       line-height: 1.5;
    }
 
    .resume-page .my-work-experience-section > h3,
    .resume-page .my-education-section > h3,
    .resume-page .my-work-experience-section .company > h3 {
-      margin: 12px 0 7px;
-      padding-bottom: 4px;
-      font-size: 15.5px;
+      margin: 16px 0 8px;
+      padding-bottom: 5px;
+      font-size: 17px;
       font-weight: 700;
    }
 
@@ -531,11 +538,11 @@
 
    .resume-page .my-work-experience-section .work-experience-title {
       margin-bottom: 4px;
-      font-size: 13px;
+      font-size: 14px;
    }
 
    .resume-page .work-experience-title .work-experience-subtitle {
-      font-size: 11px;
+      font-size: 11.5px;
    }
 
    .resume-page .my-work-experience-section .work-experience-description.list {
@@ -558,6 +565,6 @@
 
    .resume-page .experience-subheading {
       margin: 0 0 4px;
-      font-size: 10.5px;
+      font-size: 11.5px;
    }
 }
